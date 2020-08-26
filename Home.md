@@ -1,1 +1,1 @@
-Welcome to the automatic_tagging_review_ratings wiki!
+노션 새로파고 초대하고 하기 귀찮아서 공유메모장 느낌으로 쓰면 좋지않을까 싶은 위키~
